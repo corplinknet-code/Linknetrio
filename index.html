@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LinkNet Rio | Internet Banda Larga</title>
+  <meta name="description" content="Internet banda larga com planos de fibra e opções metálicas. Consulte cobertura e fale no WhatsApp." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://linknetrio.com.br/" />
+
+  <meta property="og:title" content="LinkNet Rio | Internet Banda Larga" />
+  <meta property="og:description" content="Planos de internet e consulta de cobertura. Atendimento por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://linknetrio.com.br/" />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111a2e;
+      --muted:#a9b8d6;
+      --text:#eef3ff;
+      --brand:#4ea1ff;
+      --brand2:#7c5cff;
+      --ok:#39d98a;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 20% 0%, rgba(78,161,255,.25), transparent 60%),
+        radial-gradient(1200px 600px at 80% 0%, rgba(124,92,255,.25), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:0 18px}
+    header{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.70);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:14px 0; gap:12px;
+    }
+    .logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.2px}
+    .dot{
+      width:12px;height:12px;border-radius:4px;
+      background:linear-gradient(135deg,var(--brand),var(--brand2));
+      display:inline-block;
+    }
+    .navlinks{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+    .navlinks a{color:var(--muted);font-size:14px}
+    .navlinks a:hover{color:var(--text)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:12px 16px;border-radius:12px;font-weight:800;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      border:none;
+      box-shadow: var(--shadow);
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .card{
+      background: rgba(17,26,46,.75);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero{padding:44px 0 16px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+      align-items:stretch;
+    }
+    .hero-main{padding:24px}
+    h1{margin:0 0 10px;font-size: clamp(28px, 4vw, 44px);line-height:1.1}
+    .subtitle{color:var(--muted);font-size:16px;margin:0 0 18px}
+    .pills{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+    .pill{
+      padding:8px 12px;border-radius:999px;font-size:13px;
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);
+      color:var(--muted);
+    }
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    .hero-side{padding:18px}
+    .stat{
+      padding:14px;border-radius:14px;
+      background: rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+      margin-bottom:12px;
+    }
+    .stat b{display:block;font-size:16px;margin-bottom:4px}
+    .stat span{color:var(--muted);font-size:13px}
+    section{padding:22px 0}
+    h2{margin:0 0 12px;font-size:22px}
+    .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .plan{padding:18px;position:relative;overflow:hidden}
+    .plan h3{margin:0 0 6px}
+    .price{font-size:26px;font-weight:900;margin:8px 0}
+    .small{color:var(--muted);font-size:13px;margin:0 0 12px}
+    .list{margin:0;padding-left:18px;color:var(--muted);font-size:14px}
+    .list li{margin:6px 0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .box{padding:18px}
+    .gridlist{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+    .item{
+      padding:10px 12px;border-radius:14px;
+      background: rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+      color:var(--muted);font-size:14px
+    }
+    footer{
+      padding:24px 0 40px;
+      color:var(--muted);
+      border-top:1px solid rgba(255,255,255,.08);
+      margin-top:18px;
+    }
+    .whats{
+      position:fixed;right:18px;bottom:18px;z-index:99;
+      box-shadow: var(--shadow);
+    }
+    .whats .btn{border:none}
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      .plans,.split{grid-template-columns:1fr}
+      .navlinks{display:none}
+      .gridlist{grid-template-columns:1fr}
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"InternetServiceProvider",
+    "name":"LinkNet Rio",
+    "url":"https://linknetrio.com.br/",
+    "telephone":"+55-21-3857-9090",
+    "areaServed":"Rio de Janeiro - RJ"
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo"><span class="dot"></span> LinkNet Rio</div>
+      <nav class="navlinks">
+        <a href="#planos">Planos</a>
+        <a href="#cobertura">Bairros</a>
+        <a href="#horario">Horário</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn primary" href="#contato">Chamar no WhatsApp</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="grid">
+        <div class="card hero-main">
+          <h1>Internet banda larga com planos para cada necessidade.</h1>
+          <p class="subtitle">
+            Veja os planos, confira bairros atendidos e fale direto com a LinkNet Rio pelo WhatsApp.
+          </p>
+
+          <div class="pills">
+            <div class="pill">Planos Fibra</div>
+            <div class="pill">Opções Metálico</div>
+            <div class="pill">Consulta de cobertura</div>
+            <div class="pill">Atendimento direto</div>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="#planos">Ver planos</a>
+            <a class="btn" href="#cobertura">Ver bairros</a>
+          </div>
+        </div>
+
+        <div class="card hero-side">
+          <div class="stat">
+            <b>📲 WhatsApp</b>
+            <span>(21) 3857-9090</span>
+          </div>
+          <div class="stat">
+            <b>🕒 Horário</b>
+            <span>Seg–Sex 08:00–18:00 • Sáb 08:00–17:00</span>
+          </div>
+          <div class="stat">
+            <b>📍 Cobertura</b>
+            <span>Consulte o bairro e a rua para confirmar viabilidade.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planos">
+      <h2>Planos de Fibra Óptica</h2>
+      <div class="plans">
+        <div class="card plan">
+          <h3>100 Mega</h3>
+          <div class="price">R$ 85,00/mês</div>
+          <p class="small">Para uso diário e streaming.</p>
+          <ul class="list">
+            <li>Ideal para 1–2 pessoas</li>
+            <li>Redes sociais e vídeo</li>
+            <li>Consulte cobertura</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%20100%20Mega.%20Pode%20confirmar%20cobertura%20no%20meu%20endere%C3%A7o%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+
+        <div class="card plan">
+          <h3>300 Mega</h3>
+          <div class="price">R$ 100,00/mês</div>
+          <p class="small">Para casa com mais dispositivos.</p>
+          <ul class="list">
+            <li>Streaming + trabalho</li>
+            <li>Boa folga no Wi-Fi</li>
+            <li>Consulte cobertura</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%20300%20Mega.%20Pode%20confirmar%20cobertura%20no%20meu%20endere%C3%A7o%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+
+        <div class="card plan">
+          <h3>700 Mega</h3>
+          <div class="price">R$ 105,00/mês</div>
+          <p class="small">Para quem usa bastante internet.</p>
+          <ul class="list">
+            <li>Vários usuários</li>
+            <li>Uso intenso</li>
+            <li>Consulte cobertura</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%20700%20Mega.%20Pode%20confirmar%20cobertura%20no%20meu%20endere%C3%A7o%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+
+        <div class="card plan">
+          <h3>1 Giga</h3>
+          <div class="price">R$ 125,00/mês</div>
+          <p class="small">Para quem quer alto desempenho.</p>
+          <ul class="list">
+            <li>Casa grande</li>
+            <li>Muitos dispositivos</li>
+            <li>Consulte cobertura</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%201%20Giga.%20Pode%20confirmar%20cobertura%20no%20meu%20endere%C3%A7o%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+
+        <div class="card plan">
+          <h3>1.5 Giga</h3>
+          <div class="price">R$ 160,00/mês</div>
+          <p class="small">Para exigência máxima de velocidade.</p>
+          <ul class="list">
+            <li>Uso pesado</li>
+            <li>Alta demanda</li>
+            <li>Consulte cobertura</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%201.5%20Giga.%20Pode%20confirmar%20cobertura%20no%20meu%20endere%C3%A7o%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+      </div>
+
+      <h2 style="margin-top:22px">Planos Metálico</h2>
+      <div class="plans">
+        <div class="card plan">
+          <h3>35 Mega</h3>
+          <div class="price">R$ 65,00/mês</div>
+          <p class="small">Opção alternativa conforme disponibilidade.</p>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%20Met%C3%A1lico%2035%20Mega.%20Pode%20confirmar%20cobertura%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+
+        <div class="card plan">
+          <h3>40 Mega</h3>
+          <div class="price">R$ 75,00/mês</div>
+          <p class="small">Mais velocidade no metálico.</p>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20o%20plano%20Met%C3%A1lico%2040%20Mega.%20Pode%20confirmar%20cobertura%3F" target="_blank" rel="noopener">Quero esse</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cobertura">
+      <h2>Bairros de atuação (São Gonçalo)</h2>
+      <div class="card box">
+        <p style="margin-top:0;color:var(--muted)">
+          Lista de bairros atendidos. Para confirmar rua e número, chame no WhatsApp.
+        </p>
+
+        <div class="gridlist">
+          <div class="item">Boa Vista</div>
+          <div class="item">Barro Vermelho</div>
+          <div class="item">Camarão</div>
+          <div class="item">Gradim</div>
+          <div class="item">Mangueira</div>
+          <div class="item">Paiva</div>
+          <div class="item">Parada 40</div>
+          <div class="item">Paraíso</div>
+          <div class="item">Porto da Madama</div>
+          <div class="item">Porto da Pedra</div>
+          <div class="item">Porto Novo</div>
+          <div class="item">Porto Velho</div>
+          <div class="item">Vila Lage</div>
+        </div>
+
+        <div style="margin-top:14px">
+          <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20consultar%20viabilidade%20no%20meu%20endere%C3%A7o.%20Rua%3A%20____%20Bairro%3A%20____%20N%C3%BAmero%3A%20____" target="_blank" rel="noopener">Consultar viabilidade</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="horario">
+      <h2>Horário de atendimento</h2>
+      <div class="card box">
+        <p style="margin:0"><b>Segunda a sexta:</b> 08:00 até 18:00</p>
+        <p style="margin:8px 0 0"><b>Sábado:</b> 08:00 até 17:00</p>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <div class="split">
+        <div class="card box">
+          <p style="margin-top:0"><b>Telefone / WhatsApp:</b> (21) 3857-9090</p>
+
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20consultar%20cobertura%20e%20planos." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn" href="tel:+552138579090">Ligar</a>
+          </div>
+
+          <p style="color:var(--muted);font-size:13px;margin-top:10px">
+            Endereço e e-mail podem ser adicionados aqui, se você quiser.
+          </p>
+        </div>
+
+        <div class="card box">
+          <p style="margin-top:0"><b>Mensagem pronta (copiar e colar):</b></p>
+          <p style="white-space:pre-wrap;margin:0;color:var(--muted)">
+Olá! Quero consultar cobertura e valores.
+Endereço:
+Bairro:
+Número:
+Ponto de referência:
+Melhor horário:
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> LinkNet Rio • Todos os direitos reservados
+    </footer>
+  </main>
+
+  <div class="whats">
+    <a class="btn primary" href="https://wa.me/552138579090?text=Ol%C3%A1!%20Quero%20consultar%20cobertura%20e%20planos." target="_blank" rel="noopener">
+      WhatsApp • Falar agora
+    </a>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
